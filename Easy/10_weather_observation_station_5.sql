@@ -1,0 +1,11 @@
+SELECT CITY,
+       LENGTH(CITY) AS min_length
+FROM STATION
+ORDER BY min_length,CITY
+LIMIT 1;
+
+SELECT CITY,
+       LENGTH(CITY) AS max_length
+FROM STATION
+ORDER BY max_length DESC,CITY 
+LIMIT 1;
