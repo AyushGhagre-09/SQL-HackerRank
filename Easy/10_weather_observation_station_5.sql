@@ -1,3 +1,8 @@
+-- Problem  : Weather Observation Station 5
+-- Difficulty: Easy
+-- Link     : https://www.hackerrank.com/challenges/weather-observation-station-5/problem?isFullScreen=true
+
+-- Your solution here
 SELECT CITY,
        LENGTH(CITY) AS min_length
 FROM STATION
