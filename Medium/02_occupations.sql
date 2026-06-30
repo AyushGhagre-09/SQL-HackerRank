@@ -1,6 +1,8 @@
 -- Problem  : Occupations
 -- Difficulty: Medium
 -- Link     : https://www.hackerrank.com/challenges/occupations/problem?isFullScreen=true
+
+-- Your solution here
 With ranked AS(
     SELECT 
         Name,
